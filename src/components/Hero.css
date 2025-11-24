@@ -1,0 +1,84 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Đẩy 2 phần ra 2 bên */
+  padding: 120px 10% 80px; /* Căn lề: Trên 120px (để né Navbar), 2 bên 10% */
+  background-color: #f5f7fa; /* Màu nền trùng với body */
+  min-height: 80vh; /* Chiều cao tối thiểu bằng 80% màn hình */
+}
+
+.hero-content {
+  flex: 1; /* Chiếm 1 phần không gian */
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #007bff; /* Màu xanh nút bấm */
+  color: white;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-btn:hover {
+  background-color: #0056b3; /* Màu tối hơn khi di chuột vào */
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-container {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%; /* Làm tròn ảnh */
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 5px solid white;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Đảm bảo ảnh không bị méo */
+}
+
+/* Responsive: Trên điện thoại sẽ xếp dọc */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse; /* Đảo ngược: Ảnh lên trên, chữ xuống dưới */
+    text-align: center;
+    padding-top: 100px;
+  }
+
+  .hero-image {
+    margin-bottom: 30px;
+  }
+
+  .img-container {
+    width: 250px;
+    height: 250px;
+  }
+}

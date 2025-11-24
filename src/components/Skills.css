@@ -1,0 +1,73 @@
+.skills-section {
+  padding: 80px 10%;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #333;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  width: 50px;
+  height: 4px;
+  background-color: #007bff;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+/* --- PHẦN CHỈNH SỬA QUAN TRỌNG --- */
+.skills-grid {
+  display: grid;
+  /* Mặc định trên máy tính: 5 cột bằng nhau */
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+/* Responsive: Nếu màn hình nhỏ hơn 1024px (Tablet) -> Giảm xuống 3 cột */
+@media (max-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Responsive: Nếu màn hình nhỏ hơn 600px (Điện thoại) -> Giảm xuống 2 cột */
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px; /* Giảm khoảng cách cho đỡ chật */
+  }
+}
+/* ---------------------------------- */
+
+.skill-card {
+  background: #f9f9f9;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  border: 1px solid #eee;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border-color: #007bff;
+}
+
+.skill-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}

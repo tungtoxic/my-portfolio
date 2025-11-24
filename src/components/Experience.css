@@ -1,0 +1,80 @@
+.timeline-section {
+  padding: 80px 10%;
+  background-color: #f5f7fa; /* Nền xám nhẹ lại */
+}
+
+.timeline-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #333;
+  border-left: 5px solid #007bff; /* Điểm nhấn tiêu đề */
+  padding-left: 15px;
+}
+
+/* Container chứa đường kẻ dọc */
+.timeline-container {
+  position: relative;
+  padding-left: 30px;
+  border-left: 3px solid #e0e0e0; /* Đường kẻ dọc màu xám */
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+/* Chấm tròn trên dòng thời gian */
+.timeline-dot {
+  position: absolute;
+  left: -39px; /* Căn chỉnh để chấm tròn đè lên đường kẻ dọc */
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border: 4px solid #007bff;
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.timeline-item:hover .timeline-dot {
+  background-color: #007bff; /* Khi di chuột vào thì chấm tròn đổi màu */
+  transform: scale(1.2);
+}
+
+.timeline-date {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.timeline-content {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+
+.timeline-content:hover {
+  transform: translateX(10px); /* Hiệu ứng trượt sang phải nhẹ */
+}
+
+.timeline-content h3 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.timeline-content h4 {
+  color: #007bff;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.timeline-content p {
+  color: #555;
+  line-height: 1.6;
+}

@@ -1,0 +1,15 @@
+/* FILE: src/components/Footer.css */
+.site-footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 25px 0; /* Tăng padding lên chút cho đẹp */
+  width: 100%;
+  /* margin-top: auto; -> Không cần nữa vì đã xử lý ở index.css */
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
